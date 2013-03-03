@@ -1,1 +1,3 @@
-Welcome to the astropy-tutorials wiki!
+Here is a list of ideas for tutorials:
+
+- 
