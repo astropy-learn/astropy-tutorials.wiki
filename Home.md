@@ -7,3 +7,4 @@ Here is a list of ideas for tutorials:
 - indexing: how to do things that we would otherwise do with a IDL's where function
 - how to do the same thing to everything in an array at once (like we are used to doing in IDL).
 - fit a straight line/polynomial/power law/gaussian to a scatter plot.
+- Chi^2 minimization.
