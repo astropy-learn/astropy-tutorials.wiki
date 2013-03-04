@@ -12,3 +12,5 @@ Here is a list of ideas for tutorials:
 - interpolation and rebinning. (e.g., increasing sampling of lower-resolution spectrum.)
 - applying a gaussian filter to spectrum or point source. (e.g. lowering resolution of high-res spectrum.)
 - Big data handling - I have a data file that i want to manipulate that is a few gigabytes...reading it in, not screwing up memory, doing operations, writing it back out again.
+- Read a FITS file, edit header and write it back out
+- Convert galactic to equatorial coordinates (short)
