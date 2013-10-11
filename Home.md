@@ -46,9 +46,8 @@ http://nbviewer.ipython.org/urls/github.com/keflavich/astropy-tutorials/raw/0f6f
 
 
 WAITING
-* SPECUTILS: interpolation and rebinning. (e.g., increasing sampling of lower-resolution spectrum.)
-* SPECUTILS: applying a gaussian filter to spectrum or point source. (e.g. lowering resolution of high-res spectrum.)
+* SPECUTILS: interpolation and rebinning. (e.g., increasing sampling of lower-resolution spectrum or rebin an oversampled spectrum.)
+* SPECUTILS: applying a Gaussian filter to spectrum or point source. (e.g. lowering resolution of high-res spectrum.)
 * read in, manipulate, plot spectrum from an IRAF FITS file (need header to calc wavelength), SpeX IDL FITS (wavelength & flux & unc.) Measure EW, divide by another spectrum. address common MEF issues. write out in various formats (IRAF, two column). output plot as PDF. - NOT READY
 * read in something, converting from mags to fluxes (FUNCTIONALITY NOT WRITTEN), make make SED plot. 
 table (from csv or astroquery), modeling (plank function or two) 
-
