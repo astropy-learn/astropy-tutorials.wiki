@@ -13,4 +13,4 @@ c) 'Repository permissions' (for both `astropy-tutorials` and `learn-astropy`):
 * "Contents" repository permissions (write)
 * "Actions" repository permissions (write)
 
-2) Create a secret in `astropy-tutorials` named `DISPATCH_GITHUB_TOKEN` (if it exists, update it with the new token value).
+2) Create a secret in `astropy-tutorials` (go to ‘Settings’ at the top of the page, then ‘Secrets and Variables’ in the left panel, then ‘Actions’ --> ‘New repository secret’). Name the secret `DISPATCH_GITHUB_TOKEN`, and give it the value of the token you created (if the secret already exists, update its value with the new token).
